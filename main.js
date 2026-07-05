@@ -67,16 +67,14 @@
 
 
 
-//«Фильтрация четных строк»
+// «Фильтрация четных строк»
 // let n = Number(prompt("Введите число"));
 
-// if (n % 2 === 0) {
-//     for (let i = 0; i < n; i++) {
-//         document.write("<h1>Привет, мир!</h1>");
-//     }
-// } else {
-//     for (let i = 0; i < n; i++) {
-//         document.write("<h1>Пока, мир!</h1>");
+// for (let i = 1; i <= n; i++) {
+//     if (i % 2 === 0) {
+//     document.write("<h1>Привет, мир!</h1>");
+//     } else {
+//     document.write("<h1>Пока, мир!</h1>");
 //     }
 // }
 
@@ -85,16 +83,16 @@
 
 
 //«Калькулятор копилки»
-// let num;
-// let result = 0;
+
+// let person;
+// let cool = 0;
 
 // do {
-//     num = prompt("Введите число");
+// person = prompt ('Введите число');
 
-//     if (num === null || num === "") break;
+// if (person === null || person === "") break;
 
-//     result += Number(num);
+//     cool += +person;
 
-// } while (true);
-
-// alert("Сумма чисел: " + result);
+// }while (true);
+// alert("Сумма чисел: " + cool);
